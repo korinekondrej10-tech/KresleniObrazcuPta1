@@ -10,6 +10,11 @@ namespace KresleniObrazcu.Tridy
 {
     public class Trojuhelnik : Obrazec
     {
+        public Trojuhelnik(double x, double y, double tloustkaCary, Brush vypln)
+            : base(x, y, tloustkaCary, vypln)
+        {
+        }
+
         public override void Vykresli(Canvas platno)
         {
             Polygon trojuhelnik = new Polygon
