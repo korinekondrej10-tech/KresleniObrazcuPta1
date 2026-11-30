@@ -84,6 +84,10 @@ namespace KresleniObrazcu
                     obrazec = new Trojuhelnik(x, y, tloustkaCary, vypln);
                     break;
 
+                case 3:
+                    obrazec = new Kruh(x, y, tloustkaCary, vypln);
+                    break;
+
                 default:
                     return;
             }
@@ -95,11 +99,34 @@ namespace KresleniObrazcu
             // Uložení objektu do kolekce
             obrazce.Add(obrazec);
 
+            string barva = "";
+
+            switch(cmbVypln.SelectedIndex)
+            {
+                case 0:
+                    barva = "Modrá";
+                    break;
+                case 1:
+                    barva = "Zelená";
+                    break;
+                case 2:
+                    barva = "Žlutá";
+                    break;
+                case 3:
+                    barva = "Červená";
+                    break;
+                default:
+                    barva = "Bez výplně";
+                    break;
+            }
+
+
             // Výpis do seznamu
             lstObrazce.Items.Add(
                 $"{obrazec.GetType().Name} " +
                 $"X: {x:F0}, Y: {y:F0}, " +
-                $"čára: {obrazec.TloustkaCary}");
+                $"čára: {obrazec.TloustkaCary}, " +
+                $"výplň: {barva}");
         }
 
         private void BtnSmazat_Click(
