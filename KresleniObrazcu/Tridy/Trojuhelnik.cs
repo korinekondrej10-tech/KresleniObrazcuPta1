@@ -36,5 +36,10 @@ namespace KresleniObrazcu.Tridy
 
             platno.Children.Add(trojuhelnik);
         }
+
+        public override double VypocitejObsah()
+        {
+            return (Sirka * Vyska) / 2;
+        }
     }
 }

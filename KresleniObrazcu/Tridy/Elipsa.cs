@@ -30,5 +30,10 @@ namespace KresleniObrazcu.Tridy
 
             platno.Children.Add(elipsa);
         }
+
+        public override double VypocitejObsah()
+        {
+            return Math.PI * (Sirka / 2) * (Vyska / 2);
+        }
     }
 }

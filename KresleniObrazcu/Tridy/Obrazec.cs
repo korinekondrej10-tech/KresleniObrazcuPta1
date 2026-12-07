@@ -26,5 +26,7 @@ namespace KresleniObrazcu.Tridy
         }
 
         public abstract void Vykresli(Canvas platno);
+
+        public abstract double VypocitejObsah();
     }
 }

@@ -30,5 +30,10 @@ namespace KresleniObrazcu.Tridy
 
             platno.Children.Add(obdelnik);
         }
+
+        public override double VypocitejObsah()
+        {
+            return Sirka * Vyska;
+        }
     }
 }

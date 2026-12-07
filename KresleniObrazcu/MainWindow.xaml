@@ -73,6 +73,11 @@
 
             </ComboBox>
 
+            <Button Content="Odstranit vybraný"
+                     Width="130"
+                     Margin="20,0,0,0"
+                     Click="BtnOdstranit_Click"/>
+
             <Button Content="Smazat vše"
                     Width="100"
                     Margin="20,0,0,0"

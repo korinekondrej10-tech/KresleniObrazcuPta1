@@ -25,5 +25,10 @@ namespace KresleniObrazcu.Tridy
             Canvas.SetTop(kruh, Y);
             platno.Children.Add(kruh);
         }
+
+        public override double VypocitejObsah()
+        {
+            return Math.PI * (Sirka / 2) * (Vyska / 2);
+        }
     }
 }

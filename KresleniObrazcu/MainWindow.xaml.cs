@@ -142,7 +142,8 @@ namespace KresleniObrazcu
               $"X: {x:F0}, Y: {y:F0}, " +
               $"{rozmery}, " + //Přidáno
               $"čára: {obrazec.TloustkaCary}, " +
-              $"výplň: {barva}");
+              $"výplň: {barva}" +
+              $"obsah: {obrazec.VypocitejObsah():F0} px²");
         }
 
         private void BtnSmazat_Click(
@@ -151,6 +152,24 @@ namespace KresleniObrazcu
             platno.Children.Clear();
             obrazce.Clear();
             lstObrazce.Items.Clear();
+        }
+
+        private void BtnOdstranit_Click(object sender, RoutedEventArgs e)
+        {
+            int index = lstObrazce.SelectedIndex;
+
+            if (index == -1)
+                return;
+
+            obrazce.RemoveAt(index);
+            lstObrazce.Items.RemoveAt(index);
+
+            platno.Children.Clear();
+
+            foreach (Obrazec obrazec in obrazce)
+            {
+                obrazec.Vykresli(platno);
+            }
         }
     }
 }
