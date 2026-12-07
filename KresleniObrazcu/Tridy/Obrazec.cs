@@ -14,6 +14,9 @@ namespace KresleniObrazcu.Tridy
         public double TloustkaCary { get; set; }
         public Brush Vypln { get; set; }
 
+        public double Sirka { get; set; } = 100;
+        public double Vyska { get; set; } = 80;
+
         public Obrazec(double x, double y, double tloustkaCary, Brush vypln)
         {
             X = x;

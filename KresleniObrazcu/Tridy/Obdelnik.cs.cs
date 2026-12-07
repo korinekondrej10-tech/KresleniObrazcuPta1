@@ -18,8 +18,8 @@ namespace KresleniObrazcu.Tridy
         {
             Rectangle obdelnik = new Rectangle();
 
-            obdelnik.Width = 100;
-            obdelnik.Height = 80;
+            obdelnik.Width = Sirka;
+            obdelnik.Height = Vyska;
 
             obdelnik.Stroke = Brushes.Black;
             obdelnik.StrokeThickness = TloustkaCary;

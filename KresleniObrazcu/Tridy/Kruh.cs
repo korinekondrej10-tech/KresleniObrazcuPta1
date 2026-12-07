@@ -16,8 +16,8 @@ namespace KresleniObrazcu.Tridy
         public override void Vykresli(Canvas platno)
         {
             Ellipse kruh = new Ellipse();
-            kruh.Width = 100;
-            kruh.Height = 100;
+            kruh.Width = Sirka;
+            kruh.Height = Vyska;
             kruh.Stroke = Brushes.Black;
             kruh.StrokeThickness = TloustkaCary;
             kruh.Fill = Vypln;

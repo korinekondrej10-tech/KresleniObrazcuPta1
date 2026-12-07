@@ -21,9 +21,9 @@ namespace KresleniObrazcu.Tridy
             {
                 Points = new PointCollection()
                 {
-                    new Point(50, 0),
-                    new Point(0, 80),
-                    new Point(100, 80)
+                    new Point(Sirka / 2, 0),
+                    new Point(0, Vyska),
+                    new Point(Sirka, Vyska)
                 },
 
                 Stroke = Brushes.Black,

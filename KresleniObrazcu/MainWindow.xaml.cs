@@ -91,7 +91,9 @@ namespace KresleniObrazcu
                 default:
                     return;
             }
-           
+
+            obrazec.Sirka = 150;
+            obrazec.Vyska = 100;
 
             // Vykreslení obrazce
             obrazec.Vykresli(platno);
@@ -122,11 +124,25 @@ namespace KresleniObrazcu
 
 
             // Výpis do seznamu
+          
+
+            string rozmery;
+
+            if (obrazec is Kruh)
+            {
+                rozmery = $"průměr: {obrazec.Sirka:F0}";
+            }
+            else
+            {
+                rozmery = $"šířka: {obrazec.Sirka:F0}, výška: {obrazec.Vyska:F0}";
+            }
+
             lstObrazce.Items.Add(
-                $"{obrazec.GetType().Name} " +
-                $"X: {x:F0}, Y: {y:F0}, " +
-                $"čára: {obrazec.TloustkaCary}, " +
-                $"výplň: {barva}");
+              $"{obrazec.GetType().Name} " +
+              $"X: {x:F0}, Y: {y:F0}, " +
+              $"{rozmery}, " + //Přidáno
+              $"čára: {obrazec.TloustkaCary}, " +
+              $"výplň: {barva}");
         }
 
         private void BtnSmazat_Click(
